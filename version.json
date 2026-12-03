@@ -1,12 +1,14 @@
 {
-  'versionCode': 43,
-  'versionName': '4.12',
-  'features': 'تبويب جديد «تحفة الأطفال» بالمتن كاملًا مشكولًا مع تكبير وتصغير الخط',
-  'new_features': [
-    'تبويب جديد في أعلى التطبيق: تحفة الأطفال، ٦١ بيتًا مشكولة، كل بيت تحت الآخر وعناوين الأبواب',
-    'أزرار تكبير الخط وتصغير الخط في التبويب الجديد'
-  ],
-  'fixes': [],
-  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.12',
-  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.12/muraddid.apk'
+ 'versionCode': 44,
+ 'versionName': '4.13',
+ 'features': 'شرح مفصل لكل بيت من تحفة الأطفال بالضغط مطولًا على البيت',
+ 'new_features': [
+ 'اضغط مطولًا على أي بيت في تبويب تحفة الأطفال فتظهر نافذة فيها زر تفسير مفصل وزر إلغاء، ثم يظهر شرح البيت',
+ 'رقم البيت صار في آخر البيت بعد نصه'
+ ],
+ 'fixes': [
+ 'تصحيح ضبط الشطر الثاني من البيت الخامس عشر'
+ ],
+ 'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.13',
+ 'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.13/muraddid.apk'
 }
