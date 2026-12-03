@@ -1,11 +1,12 @@
 {
-  'versionCode': 41,
-  'versionName': '4.10',
-  'features': 'حذف الشيخ حسن صالح من التطبيق بالكامل',
-  'new_features': [],
-  'fixes': [
-    'تم حذف الشيخ حسن صالح من قائمة القراء وحذف ملفاته المحفوظة. إذا كان مختارًا يرجع التطبيق تلقائيًا إلى أول قارئ'
+  'versionCode': 42,
+  'versionName': '4.11',
+  'features': 'قائمة الضغط المطوّل على الآية في شاشة التلاوة (علامة مرجعية، التفسير، اختيار كتاب التفسير)، والبسملة عند الاستئناف بعد الإيقاف المؤقت',
+  'new_features': [
+    'اضغط مطولًا على نص الآية في شاشة التلاوة لإضافة علامة مرجعية أو فتح التفسير أو اختيار كتاب التفسير',
+    'عند الاستئناف بعد الإيقاف المؤقت يقرأ البسملة أولًا ثم يعيد الآية الحالية'
   ],
-  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.10',
-  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.10/muraddid.apk'
+  'fixes': [],
+  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.11',
+  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.11/muraddid.apk'
 }
