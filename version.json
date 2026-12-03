@@ -1,11 +1,11 @@
 {
-  'versionCode': 38,
-  'versionName': '4.7',
-  'features': 'إصلاح توقيت آيات الشيخ حسن صالح',
+  'versionCode': 39,
+  'versionName': '4.8',
+  'features': 'إصلاح الصوت الصامت في 18 سورة لحسن صالح',
   'new_features': [],
   'fixes': [
-    'إصلاح مهم: الاستماع إلى آية واحدة مع الشيخ حسن صالح كان يبدأ متأخرًا ويتجاوز نهاية الآية، خاصة في السور الطويلة مثل البقرة. تم تصحيح جدول توقيت الآيات والتحقق منه على الصوت نفسه، وتصحيح حساب زمن الإطارات'
+    'إصلاح: 18 سورة للشيخ حسن صالح (النور، ومن الزخرف إلى محمد، ومن الرحمن إلى التحريم) كانت تُسمع بدون صوت عندما يكون الجهاز على الصوت الأحادي (مونو). الآن تعمل بشكل طبيعي'
   ],
-  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.7',
-  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.7/muraddid.apk'
+  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.8',
+  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.8/muraddid.apk'
 }
