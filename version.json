@@ -1,11 +1,11 @@
 {
-  'versionCode': 37,
-  'versionName': '4.6',
-  'features': 'إصلاح استماع الآية الواحدة مع الشيخ حسن صالح',
+  'versionCode': 38,
+  'versionName': '4.7',
+  'features': 'إصلاح توقيت آيات الشيخ حسن صالح',
   'new_features': [],
   'fixes': [
-    'إصلاح مهم: الاستماع إلى آية واحدة من المصحف مع الشيخ حسن صالح كان يبدأ متأخرًا قليلًا ويكمل إلى نهاية السورة؛ الآن يبدأ من بداية الآية ويتوقف في نهايتها مثل باقي القراء'
+    'إصلاح مهم: الاستماع إلى آية واحدة مع الشيخ حسن صالح كان يبدأ متأخرًا ويتجاوز نهاية الآية، خاصة في السور الطويلة مثل البقرة. تم تصحيح جدول توقيت الآيات والتحقق منه على الصوت نفسه، وتصحيح حساب زمن الإطارات'
   ],
-  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.6',
-  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.6/muraddid.apk'
+  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.7',
+  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.7/muraddid.apk'
 }
