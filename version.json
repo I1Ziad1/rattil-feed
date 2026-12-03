@@ -1,0 +1,9 @@
+{
+  'versionCode': 36,
+  'versionName': '4.5',
+  'features': 'نقل عنوان خادم التحديثات إلى مستودع مستقل',
+  'new_features': [],
+  'fixes': [],
+  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.5',
+  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.5/muraddid.apk'
+}
