@@ -1,12 +1,14 @@
 {
- 'versionCode': 45,
- 'versionName': '4.14',
- 'features': 'مراجعة شاملة لشرح أبيات تحفة الأطفال كلها وتصحيح الأخطاء',
- 'new_features': [],
- 'fixes': [
- 'إعادة كتابة شرح الأبيات الأحد والستين بعد مراجعة كل بيت مع نصه، وتصحيح الأمثلة والتعريفات',
- 'حذف المعلومات غير المؤكدة من الشرح'
- ],
- 'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.14',
- 'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.14/muraddid.apk'
+  "versionCode": 46,
+  "versionName": "4.15",
+  "features": "مراجعة شرح تحفة الأطفال وضبط الأبيات على مصادر معروفة",
+  "new_features": [
+    "تم تدقيق شرح الأبيات كلها ومقارنة ضبط المتن بنسخ محققة، مع ذكر معنى البيتين ١٦ و٢٧ وعبارة «ابْغِ حَجَّكَ وَخَفْ عَقِيمَهُ»."
+  ],
+  "fixes": [
+    "تصحيح معنى «ثُمَّ كَرِّرَنَّهْ» في البيت ١٢ وحذف مثال «مَنْ رَاقٍ» منه.",
+    "تصحيح معنى «نَدٌّ» في البيت ٥٩، وتعريف الناظم ونسبته، ومقادير المد في الأبيات ٤٣ و٤٤ و٥٤، وأمثلة المد اللازم الحرفي."
+  ],
+  "url": "https://github.com/I1Ziad1/rattil-feed/releases/download/v4.15/muraddid.apk",
+  "apk": "https://github.com/I1Ziad1/rattil-feed/releases/download/v4.15/muraddid.apk"
 }
