@@ -1,11 +1,12 @@
 {
-  'versionCode': 39,
-  'versionName': '4.8',
-  'features': 'إصلاح الصوت الصامت في 18 سورة لحسن صالح',
+  'versionCode': 40,
+  'versionName': '4.9',
+  'features': 'إصلاح الصوت المقطوع في 18 سورة لحسن صالح، وتذكّر اختيار التفسير',
   'new_features': [],
   'fixes': [
-    'إصلاح: 18 سورة للشيخ حسن صالح (النور، ومن الزخرف إلى محمد، ومن الرحمن إلى التحريم) كانت تُسمع بدون صوت عندما يكون الجهاز على الصوت الأحادي (مونو). الآن تعمل بشكل طبيعي'
+    'إصلاح: 18 سورة للشيخ حسن صالح (النور، ومن الزخرف إلى محمد، ومن الرحمن إلى التحريم) كان صوتها يتقطع لأن ملفاتها الأصلية معكوسة الطور. الآن تُحمَّل نسخة سليمة من نفس التلاوة وتعمل بصوت عادي',
+    'إصلاح: التطبيق يتذكر الآن التفسير الذي اخترته (الميسر أو ابن كثير) ولا يرجع للآخر'
   ],
-  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.8',
-  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.8/muraddid.apk'
+  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.9',
+  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.9/muraddid.apk'
 }
