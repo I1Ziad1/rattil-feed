@@ -1,14 +1,12 @@
 {
- 'versionCode': 44,
- 'versionName': '4.13',
- 'features': 'شرح مفصل لكل بيت من تحفة الأطفال بالضغط مطولًا على البيت',
- 'new_features': [
- 'اضغط مطولًا على أي بيت في تبويب تحفة الأطفال فتظهر نافذة فيها زر تفسير مفصل وزر إلغاء، ثم يظهر شرح البيت',
- 'رقم البيت صار في آخر البيت بعد نصه'
- ],
+ 'versionCode': 45,
+ 'versionName': '4.14',
+ 'features': 'مراجعة شاملة لشرح أبيات تحفة الأطفال كلها وتصحيح الأخطاء',
+ 'new_features': [],
  'fixes': [
- 'تصحيح ضبط الشطر الثاني من البيت الخامس عشر'
+ 'إعادة كتابة شرح الأبيات الأحد والستين بعد مراجعة كل بيت مع نصه، وتصحيح الأمثلة والتعريفات',
+ 'حذف المعلومات غير المؤكدة من الشرح'
  ],
- 'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.13',
- 'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.13/muraddid.apk'
+ 'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.14',
+ 'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.14/muraddid.apk'
 }
