@@ -1,9 +1,11 @@
 {
-  'versionCode': 36,
-  'versionName': '4.5',
-  'features': 'نقل عنوان خادم التحديثات إلى مستودع مستقل',
+  'versionCode': 37,
+  'versionName': '4.6',
+  'features': 'إصلاح استماع الآية الواحدة مع الشيخ حسن صالح',
   'new_features': [],
-  'fixes': [],
-  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.5',
-  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.5/muraddid.apk'
+  'fixes': [
+    'إصلاح مهم: الاستماع إلى آية واحدة من المصحف مع الشيخ حسن صالح كان يبدأ متأخرًا قليلًا ويكمل إلى نهاية السورة؛ الآن يبدأ من بداية الآية ويتوقف في نهايتها مثل باقي القراء'
+  ],
+  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.6',
+  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.6/muraddid.apk'
 }
