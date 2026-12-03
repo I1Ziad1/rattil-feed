@@ -1,12 +1,12 @@
 {
-  'versionCode': 42,
-  'versionName': '4.11',
-  'features': 'قائمة الضغط المطوّل على الآية في شاشة التلاوة (علامة مرجعية، التفسير، اختيار كتاب التفسير)، والبسملة عند الاستئناف بعد الإيقاف المؤقت',
+  'versionCode': 43,
+  'versionName': '4.12',
+  'features': 'تبويب جديد «تحفة الأطفال» بالمتن كاملًا مشكولًا مع تكبير وتصغير الخط',
   'new_features': [
-    'اضغط مطولًا على نص الآية في شاشة التلاوة لإضافة علامة مرجعية أو فتح التفسير أو اختيار كتاب التفسير',
-    'عند الاستئناف بعد الإيقاف المؤقت يقرأ البسملة أولًا ثم يعيد الآية الحالية'
+    'تبويب جديد في أعلى التطبيق: تحفة الأطفال، ٦١ بيتًا مشكولة، كل بيت تحت الآخر وعناوين الأبواب',
+    'أزرار تكبير الخط وتصغير الخط في التبويب الجديد'
   ],
   'fixes': [],
-  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.11',
-  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.11/muraddid.apk'
+  'url': 'https://github.com/I1Ziad1/rattil-feed/releases/tag/v4.12',
+  'apk': 'https://github.com/I1Ziad1/rattil-feed/releases/download/v4.12/muraddid.apk'
 }
