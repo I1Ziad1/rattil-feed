@@ -1,13 +1,15 @@
 {
- "versionCode": 49,
- "versionName": "4.18",
- "features": "زر «طريقة استخدام التطبيق» في نافذة عن التطبيق: شرح كل ميزة باسمها",
+ "versionCode": 50,
+ "versionName": "4.19",
+ "features": "مؤقت النوم في الإعدادات، وكل النوافذ بالشكل المزخرف",
  "new_features": [
- "زر «طريقة استخدام التطبيق» في نافذة «عن التطبيق»: يفتح صفحة مزخرفة فيها كل ميزة بعنوان منفصل وشرح مفصل منفصل، وزر «تم» ثابت في أسفلها"
+ "مؤقت النوم في الإعدادات: من ١ إلى ٦٠ دقيقة أو حتى نهاية السورة، وعند انتهاء الوقت تكمل الآية للآخر ثم تتوقف",
+ "كل النوافذ في التطبيق بالشكل المزخرف نفسه، ونافذة تأكيد الحذف فيها زر «لا» وزر «نعم»"
  ],
  "fixes": [
+ "قراءة القيمة الجديدة لمؤقت النوم بعد اختيارها، ونافذة صغيرة تؤكد الحذف",
  "تجاهل أي علامة مرجعية تالفة بدل أن تسبب مشكلة"
  ],
- "url": "https://github.com/I1Ziad1/rattil-feed/releases/download/v4.18/muraddid.apk",
- "apk": "https://github.com/I1Ziad1/rattil-feed/releases/download/v4.18/muraddid.apk"
+ "url": "https://github.com/I1Ziad1/rattil-feed/releases/download/v4.19/muraddid.apk",
+ "apk": "https://github.com/I1Ziad1/rattil-feed/releases/download/v4.19/muraddid.apk"
 }
