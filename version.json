@@ -1,6 +1,6 @@
 {
- "versionCode": 51,
- "versionName": "4.20",
+ "versionCode": 52,
+ "versionName": "4.21",
  "features": "تبويب الأذكار مع دعاء ختم القرآن وتكبير وتصغير الخط، وإصلاحات في الكود",
  "new_features": [
   "تبويب «الأذكار» ودعاء ختم القرآن بالتشكيل",
@@ -15,6 +15,6 @@
   "رسالة التحديث بعد إلغاء التثبيت",
   "حماية حجم الخط في المصحف وتحفة الأطفال"
  ],
- "url": "https://github.com/I1Ziad1/rattil-feed/releases/download/v4.20/muraddid.apk",
- "apk": "https://github.com/I1Ziad1/rattil-feed/releases/download/v4.20/muraddid.apk"
+ "url": "https://github.com/I1Ziad1/rattil-feed/releases/download/v4.21/muraddid.apk",
+ "apk": "https://github.com/I1Ziad1/rattil-feed/releases/download/v4.21/muraddid.apk"
 }
