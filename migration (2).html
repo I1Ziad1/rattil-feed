@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!--
+  Rattil migration page.
+
+  ONE thing to set before publishing: APK_URL in the script at the bottom.
+  Everything else is final.
+
+  Lives next to privacy.html in the public feed repo, so once pushed to
+  I1Ziad1/rattil-feed it is served at:
+      https://i1ziad1.github.io/rattil-feed/migration.html
+  The app opens this address when version.json has "apk": "" and
+  "url": "https://i1ziad1.github.io/rattil-feed/migration.html".
+
+  Screen-reader rules this page follows: one heading, one short paragraph,
+  one big labelled button, no images, no menus, no emoji, plain Arabic.
+-->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>انتقل تطبيق رتل إلى إصدار جديد</title>
+<style>
+  :root { color-scheme: light; }
+  body {
+    margin: 0;
+    padding: 24px 20px 48px;
+    background: #FBF7EE;
+    color: #1A1A1A;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Naskh Arabic", serif;
+    font-size: 22px;
+    line-height: 1.75;
+  }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 {
+    font-size: 30px;
+    line-height: 1.45;
+    margin: 0 0 20px;
+    color: #6B1F1F;
+  }
+  p { margin: 0 0 20px; }
+  .btn {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 26px 20px;
+    background: #6B1F1F;
+    color: #FFFFFF;
+    text-align: center;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 14px;
+    border: 3px solid #6B1F1F;
+  }
+  .btn:focus, .btn:active { outline: 4px solid #B8912A; outline-offset: 4px; }
+  .note { font-size: 19px; color: #333333; }
+  .pending { display: none; background: #FFF3CD; border: 2px solid #B8912A; padding: 16px; border-radius: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>انتقل تطبيق رتل إلى إصدار جديد</h1>
+
+  <p id="lead">بدأ تنزيل التطبيق الجديد. لو لم يبدأ التنزيل، اضغط الزر الكبير تحت.</p>
+
+  <p id="pending" class="pending">لم يُضبط رابط التنزيل بعد.</p>
+
+  <p><a class="btn" id="dl" href="#pending" role="button">تنزيل التطبيق الجديد</a></p>
+
+  <p class="note">بعد ما تثبّت التطبيق الجديد، تقدر تحذف التطبيق القديم.</p>
+
+  <p class="note">التحميلات والعلامات المرجعية والإعدادات القديمة مش هتنتقل، لأنها محفوظة جوه التطبيق القديم وبتتمسح مع حذفه.</p>
+</main>
+
+<script>
+  // ── set this to the new app's APK address before publishing ──
+  var APK_URL = "https://github.com/I1Ziad1/rattil-feed/releases/download/v1.6/muraddid.apk";
+  // ─────────────────────────────────────────────────────────────
+
+  (function () {
+    var a = document.getElementById("dl");
+    if (APK_URL) {
+      a.href = APK_URL;
+      // Start the download on open. The button stays as the fallback for a
+      // browser that blocks a download nobody tapped.
+      window.addEventListener("load", function () {
+        try { a.click(); } catch (e) { /* the button still works */ }
+      });
+    } else {
+      document.getElementById("pending").style.display = "block";
+      document.getElementById("lead").textContent =
+        "صفحة الانتقال جاهزة، لكن رابط التنزيل لم يُضبط بعد.";
+    }
+  })();
+</script>
+</body>
+</html>
